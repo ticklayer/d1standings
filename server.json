@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.d1standings/d1standings",
+  "title": "D1Standings — US Division I College Sports Standings & Polls",
+  "description": "Division I college sports standings, polls, Power Index, Quad-1-4 resumes & 2004-present data.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.d1standings.com",
+  "repository": {
+    "url": "https://github.com/ticklayer/d1standings",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.d1standings.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Commercial API bearer token (Bearer d1sapi_v1.*) from https://www.d1standings.com/pro. Required for tools/call; initialize and tools/list are open.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

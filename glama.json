@@ -1,0 +1,11 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "name": "D1Standings",
+  "description": "Remote MCP server for D1Standings.com — US Division I college sports standings, weekly national polls, D1 Power Index, Quad-1-4 tournament resumes, SOS/SOR, Pythagorean wins, and 2004-present archives across FBS, FCS, Men's & Women's Basketball, and D1 Baseball.",
+  "websiteUrl": "https://www.d1standings.com",
+  "endpoint": "https://www.d1standings.com/mcp",
+  "transport": "streamable-http",
+  "maintainers": [
+    "ticklayer"
+  ]
+}
