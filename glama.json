@@ -6,6 +6,6 @@
   "endpoint": "https://www.d1standings.com/mcp",
   "transport": "streamable-http",
   "maintainers": [
-    "ticklayer"
+    "ticklayer-dev"
   ]
 }
