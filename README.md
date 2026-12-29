@@ -1,5 +1,7 @@
 # D1Standings Public MCP & Agent Skill Export
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ticklayer-d1standings-8b6f5be2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ticklayer-d1standings-8b6f5be2)
+
 Official public metadata and AI agent skill package for **[D1Standings.com](https://www.d1standings.com)** — the independent Zero-JS US Division I college sports standings, weekly national polls, D1 Power Index, Quad-1–4 resume, SOS/SOR, Pythagorean luck delta, and 2004–present archive platform covering:
 
 - **FBS Football** (`/football`)
